@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cero Aburrimiento se ha mudado</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ceroaburrimiento.github.io/">
+
+<script>
+  // Lleva a la misma página en la dirección nueva (también para cada juego)
+  var resto = location.pathname.replace(/^\/cero-aburrimiento\/?/, "");
+  location.replace("https://ceroaburrimiento.github.io/" + resto + location.search + location.hash);
+</script>
+<style>body{background:#0a0a18;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:60px 20px}a{color:#33f0ff}</style>
+</head>
+<body>
+<p>Cero Aburrimiento tiene nueva dirección:</p>
+<p><a href="https://ceroaburrimiento.github.io/">ceroaburrimiento.github.io</a></p>
+</body>
+</html>
